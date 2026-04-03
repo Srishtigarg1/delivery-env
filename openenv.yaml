@@ -1,0 +1,13 @@
+name: delivery_env
+version: 1.0
+
+entrypoint: my_env.py
+
+actions:
+  type: discrete
+  size: 5
+
+observation_space:
+  type: coordinates
+
+reward_range: [0, 1]
